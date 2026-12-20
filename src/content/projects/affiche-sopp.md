@@ -5,6 +5,9 @@ description: "Affiche au format A2 pour SOPP, « smart drink » : une canette ou
 cover: ../../assets/projects/affiche-sopp-mockup.jpg
 coverAlt: "Affiche SOPP encadrée sur un mur gris"
 format: "Affiche A2"
+context: "Projet scolaire."
+year: 2026
+tools: ["Photoshop"]
 featured: false
 order: 19
 gallery:

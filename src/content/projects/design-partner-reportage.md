@@ -5,6 +5,7 @@ description: "Reportage photo dans les ateliers de Design Partner : broderie, tr
 cover: ../../assets/projects/design-partner-reportage-cover.jpg
 coverAlt: "Mains tenant deux bobines de fil doré"
 format: "Reportage photo en atelier"
+tools: ["Lightroom"]
 context: "Réalisé pendant mes deux ans d'alternance chez Design Partner."
 featured: false
 order: 11

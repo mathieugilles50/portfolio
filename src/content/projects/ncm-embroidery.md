@@ -7,6 +7,7 @@ coverAlt: "Bobines de fil à broder alignées"
 video: /videos/ncm-embroidery.mp4
 preview: /videos/ncm-embroidery-apercu.mp4
 format: "Animation de 50 s, versions 16:9 et 9:16"
+tools: ["After Effects"]
 context: "Réalisé pendant mon alternance chez Design Partner, pour NCM Embroidery."
 featured: false
 order: 9

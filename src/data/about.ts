@@ -67,6 +67,7 @@ export const about = {
     'Tournage et captation vidéo',
     'Installation de studio (lumière, son, plateau)',
     'Storyboard',
+    'Sound design',
     'Publicités et films de marque',
     'Podcasts vidéo',
     // Animation
@@ -81,7 +82,7 @@ export const about = {
     'Photographie',
     'UX/UI (Figma)',
   ],
-  software: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Illustrator', 'InDesign', 'Canva', 'Figma', 'Blender'],
+  software: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Illustrator', 'InDesign', 'Canva', 'Figma', 'Blender', 'Lightroom'],
   /** Vide = rubrique « Intérêts » masquée. */
   interests: [] as string[],
   qualities: [] as { title: string; text: string }[],
