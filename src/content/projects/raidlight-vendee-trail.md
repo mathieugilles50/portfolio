@@ -1,7 +1,7 @@
 ---
 title: "Raidlight Vendée Trail 2024"
 category: video
-description: "Film de la course Raidlight Vendée Trail 2024 : coureurs en forêt, littoral vu du ciel et remise des prix."
+description: "Film de 3 min de la course Raidlight Vendée Trail 2024 : coureurs en forêt, littoral vu du ciel et remise des prix."
 cover: ../../assets/projects/raidlight-vendee-trail-cover.jpg
 coverAlt: "Coureurs sur un sentier en forêt de pins"
 video: /videos/raidlight-vendee-trail.mp4

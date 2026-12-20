@@ -1,7 +1,7 @@
 ---
 title: "La Guinguette des Loupiots · Une Libellule"
 category: video
-description: "Captation de « Une Libellule » par La Guinguette des Loupiots : chanteuse, musiciens et danseurs sur scène."
+description: "Captation de 3 min de « Une Libellule » par La Guinguette des Loupiots : chanteuse, musiciens et danseurs sur scène."
 cover: ../../assets/projects/guinguette-des-loupiots-cover.jpg
 coverAlt: "Musiciens sur scène, accordéon et marionnette, sous des fanions"
 video: /videos/guinguette-des-loupiots.mp4

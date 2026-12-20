@@ -1,7 +1,7 @@
 ---
 title: "Générique Stranger Things"
 category: video
-description: "Générique inspiré de la série Stranger Things, réalisé avec Rémi Corbeau et Marina Plantegenest."
+description: "Générique de 1 min 30 inspiré de la série Stranger Things, réalisé à trois avec Rémi Corbeau et Marina Plantegenest."
 cover: ../../assets/projects/stranger-things-generique-cover.jpg
 coverAlt: "Dé à vingt faces sous une lumière rouge"
 video: /videos/stranger-things-generique.mp4

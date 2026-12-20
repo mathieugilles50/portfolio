@@ -1,7 +1,7 @@
 ---
 title: "Nimi Vision · Animation des services"
 category: motion
-description: "Animation qui présente les services de l'agence Nimi Vision : photo, création de sites web et invitation à prendre contact."
+description: "Animation de 50 s au format bandeau qui présente les services de l'agence Nimi Vision : photo, création de sites web, puis invitation à prendre contact."
 cover: ../../assets/projects/nimi-vision-animation-cover.jpg
 coverAlt: "Ordinateur portable affichant le site Transports Vicman"
 video: /videos/nimi-vision-animation.mp4

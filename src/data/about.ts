@@ -16,7 +16,7 @@ export const about = {
   /** Poste recherché, affiché en accroche au-dessus de la présentation. */
   role: 'Monteur vidéo · Motion designer',
   intro:
-    "Diplômé d'un BUT MMI et d'un Master Directeur Artistique Digital, je réalise des films de marque, des publicités et des animations, du tournage au montage final. Après deux ans d'alternance en photo et vidéo et un stage en agence audiovisuelle, je recherche un poste en montage vidéo et motion design.",
+    "Diplômé d'un BUT MMI et d'un Master Directeur Artistique Digital, je réalise des films de marque, des publicités et des animations, du tournage au montage final. J'ai acquis mon expérience pendant deux ans d'alternance en photo et vidéo et un stage en agence audiovisuelle.",
   /** Ville et langues, affichées sous le portrait. */
   infos: [
     { label: 'Ville', value: 'Guilberville, Normandie' },
@@ -25,16 +25,16 @@ export const about = {
   vision: '',
   timeline: [
     { year: '2024 – 2026', title: 'Master Directeur Artistique Digital', place: 'MyDigitalSchool (MDS), Caen · en alternance' },
-    { year: '2024 – 2026', title: 'Alternance photo et vidéo', place: 'Design Partner, Vire' },
-    { year: '2024', title: 'Stage vidéo et animation · 14 semaines', place: 'Nimi Vision, Vendée' },
-    { year: '2023', title: 'Stage vidéo et affiches · 10 semaines', place: 'Mairie de Vire' },
+    { year: '2024 – 2026', title: 'Alternance photo et vidéo', place: 'Design Partner, Vire Normandie' },
+    { year: '2024', title: 'Stage vidéo et animation · 14 semaines', place: 'Nimi Vision, Saint-Gilles-Croix-de-Vie' },
+    { year: '2023', title: 'Stage vidéo et affiches · 10 semaines', place: 'Mairie de Vire Normandie' },
     { year: '2021 – 2024', title: "BUT MMI · Métiers du Multimédia et de l'Internet", place: 'IUT de Saint-Lô' },
   ],
   /** Ce que vous faites concrètement en poste (repris du CV). */
   experience: [
     {
       title: 'Design Partner · Photo et vidéo',
-      meta: 'Alternance · 2 ans · 2024 – 2026 · Vire',
+      meta: 'Alternance · 2 ans · 2024 – 2026 · Vire Normandie',
       points: [
         'Tournage et captation vidéo, en studio et sur le terrain',
         'Montage et post-production de films de marque et de publicités',
@@ -47,7 +47,7 @@ export const about = {
     },
     {
       title: 'Nimi Vision · Vidéo et animation',
-      meta: 'Stage · 14 semaines · 2024 · Vendée',
+      meta: 'Stage · 14 semaines · 2024 · Saint-Gilles-Croix-de-Vie',
       points: [
         "Captation d'événements : course, concert",
         "Montage, dont la bande démo de l'agence",
@@ -56,20 +56,32 @@ export const about = {
       ],
     },
     {
-      title: 'Mairie de Vire',
-      meta: 'Stage · 10 semaines · 2023 · Vire',
+      title: 'Mairie de Vire Normandie',
+      meta: 'Stage · 10 semaines · 2023 · Vire Normandie',
       points: ['Réalisation de vidéos pour la communication de la ville', "Création d'affiches"],
     },
   ] as { title: string; meta: string; points: string[]; clients?: string }[],
   skills: [
+    // Vidéo
     'Montage vidéo',
-    'Motion design et animation 2D',
     'Tournage et captation vidéo',
-    'Déclinaisons pour les réseaux (16:9, 1:1, 9:16)',
+    'Installation de studio (lumière, son, plateau)',
+    'Storyboard',
     'Publicités et films de marque',
-    'Photographie et affiches',
+    'Podcasts vidéo',
+    // Animation
+    'Motion design et animation 2D',
+    'Animation 3D (Blender)',
+    // Réseaux sociaux
+    'Réalisation et publication pour les réseaux sociaux',
+    'Déclinaisons pour les réseaux (16:9, 1:1, 9:16)',
+    // Graphisme et image
+    'Graphisme et affiches',
+    'Identité visuelle',
+    'Photographie',
+    'UX/UI (Figma)',
   ],
-  software: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Illustrator', 'InDesign', 'Canva', 'Figma'],
+  software: ['Premiere Pro', 'After Effects', 'DaVinci Resolve', 'Photoshop', 'Illustrator', 'InDesign', 'Canva', 'Figma', 'Blender'],
   /** Vide = rubrique « Intérêts » masquée. */
   interests: [] as string[],
   qualities: [] as { title: string; text: string }[],

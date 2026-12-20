@@ -5,6 +5,7 @@ description: "Séance photo en studio pour Sainte Armure : pulls, jeans, écharp
 cover: ../../assets/projects/sainte-armure-shooting-cover.jpg
 coverAlt: "Deux modèles en pull rouge et pull marine qui rient, sur fond gris clair"
 format: "Photographie en studio, plans en pied et détails produits"
+context: "Réalisé pendant mon alternance chez Design Partner, pour Sainte Armure."
 featured: true
 featuredOrder: 5
 order: 10
