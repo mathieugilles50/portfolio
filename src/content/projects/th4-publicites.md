@@ -7,6 +7,7 @@ coverAlt: "Homme en veste personnalisée tenant un carton dans un entrepôt"
 video: /videos/th4-publicites.mp4
 preview: /videos/th4-publicites-apercu.mp4
 format: "Spots de 15 à 16 s, 16:9"
+year: 2026
 context: "Réalisé pendant mon alternance chez Design Partner, pour TH4."
 featured: false
 tools: ["DaVinci Resolve"]

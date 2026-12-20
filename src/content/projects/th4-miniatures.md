@@ -5,6 +5,7 @@ description: "Miniatures pour les chaînes vidéo de TH4 : tutoriels « Poser un
 cover: ../../assets/projects/th4-miniatures-cover.jpg
 coverAlt: "Miniature du podcast TH4 Focus avec Sainte Armure : comment bien choisir son pull"
 format: "Miniatures 16:9"
+year: 2026
 tools: ["Photoshop"]
 context: "Réalisé pendant mon alternance chez Design Partner, pour TH4."
 featured: false
