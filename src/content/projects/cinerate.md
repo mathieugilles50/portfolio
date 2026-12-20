@@ -9,6 +9,7 @@ video: /videos/cinerate-promo.mp4
 preview: /videos/cinerate-promo-apercu.mp4
 tools: ["Figma"]
 format: "Application mobile · 39 écrans"
+year: 2025
 process:
   - title: Persona
     text: "Paul, 24 ans, fan de séries et de films : ses motivations, ses frustrations et ses objectifs avec l'application."
